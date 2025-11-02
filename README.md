@@ -323,4 +323,5 @@ For support and questions:
 
 Built with ❤️ using GetStream.io, OpenAI, and modern web technologies.
 #   S M A R T - A I - c h a t - b o t  
+ #   s m a r t - A i - c h a t b o t  
  
